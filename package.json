@@ -1,0 +1,22 @@
+{
+  "name": "hamkke-harang-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "함께하랑 사회적협동조합 센터 운영·아이·보호자 앱",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "demo": "node scripts/seed-demo.js",
+    "check": "node scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "optionalDependencies": {
+    "pg": "^8.13.1"
+  }
+}
