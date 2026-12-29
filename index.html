@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>함께하랑 앱 최종 완성본</title>
+<meta name="claude:search" content="함께하랑 센터 운영 앱의 최종 완성본 체험판입니다. 첫 화면, 관리자, 선생님, 정회원, 아이 화면을 버튼으로 바꿔 가며 출결, 수강신청, 프로그램 웹자보, 스스로 한 걸음, 선생님별 메뉴 권한을 예시 데이터로 둘러볼 수 있습니다. 파란색·주황·초록 브랜드 색의 모바일 앱 화면입니다.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="./styles.css">
+<style>
+.demo-bar{background:#083A5C;color:#fff;font-size:13px;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:center;line-height:1.4}
+.demo-bar button{font:inherit;font-weight:700;border:1.5px solid rgba(255,255,255,.5);background:transparent;color:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;min-height:34px}
+.demo-bar button[aria-pressed="true"]{background:#fff;border-color:#fff;color:#0c5a84}
+.demo-bar button:focus-visible{outline:3px solid #ffb926;outline-offset:2px}
+.demo-bar small{width:100%;text-align:center}
+</style>
+</head>
+<body data-space="auth">
+  <div class="demo-bar" role="group" aria-label="화면 고르기">
+    <button type="button" data-demo="landing" aria-pressed="true">첫 화면</button>
+    <button type="button" data-demo="admin" aria-pressed="false">관리자</button>
+    <button type="button" data-demo="teacher" aria-pressed="false">선생님</button>
+    <button type="button" data-demo="parent" aria-pressed="false">정회원</button>
+    <button type="button" data-demo="kid" aria-pressed="false">아이</button>
+    <small>예시 데이터예요. 저장·전송되지 않아요. 실제 이름이나 비밀번호는 넣지 마세요.</small>
+  </div>
+  <div class="shell">
+    <header class="app-head" id="head"></header>
+    <main class="app-main" id="main" tabindex="-1" aria-live="polite"><p class="muted">불러오는 중…</p></main>
+  </div>
+  <nav class="app-nav" id="nav" aria-label="메뉴" hidden></nav>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="./mock.js"></script>
+  <script defer src="./app.js"></script>
+</body>
+</html>
